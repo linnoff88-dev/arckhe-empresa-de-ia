@@ -22,4 +22,4 @@ Regra de fundo: **privilégio mínimo**, ou seja, o agente só acessa o que a ta
 **Obrigatórios:** os itens 2, 4 e 10. Sem qualquer um deles, o máximo é **piloto só com supervisêo**, mesmo com 9 marcados.
 
 Base: princípio do privilégio mínimo e OWASP Top 10 for Agentic Applications 2026 (genai.owasp.org), traduzidos para quem nêo é técnico.
-Versêo interativa: https://linnoff88-dev.github.io/
+Versêo interativa: https://linnoff88-dev.github.io/arckhe-empresa-de-ia/

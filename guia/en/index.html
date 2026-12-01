@@ -1,43 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your AI company — produce AI, don't just consume it</title>
 <meta name="description" content="Free kit for small and mid-sized businesses to become AI companies: Process X-ray, cost-per-task calculator and safe agent checklist, plus the ARCKHÉ course track.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ok:#7CE0C6; --warn:#F2B45C; --bad:#E0736F;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ok:#6C67BD; --warn:#AA85B1; --bad:#E0736F;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ok:#0E6B55; --warn:#8F520A; --bad:#b42318;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light .btn{background:#FACC15}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light a:not(.btn):not(.ARCKHÉ):not(.pro):not(.brand){color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a:not(.btn):not(.ARCKHÉ):not(.pro):not(.brand){color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
   .mut{color:var(--mut)} .amb{color:var(--amb)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   .chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
   nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
   body.light nav{background:rgba(246,247,249,.85)}
@@ -54,7 +55,7 @@
   .lang a{color:var(--mut)!important;padding:.2em .45em;border-radius:6px;text-decoration:none!important} .lang a.on{color:var(--amb)!important;background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206!important;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:.95rem;text-decoration:none!important}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14!important;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:.95rem;text-decoration:none!important}
   .btn.ghost{background:transparent!important;color:var(--txt)!important;border:1px solid var(--line)}
   .btn.sm{padding:.4em .8em;font-size:.85rem}
   @media(max-width:860px){nav .links a.sec{display:none}}
@@ -89,7 +90,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:34px}
   .step>div{min-width:0}
   @media(max-width:600px){.step{grid-template-columns:1fr;gap:10px}}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.15rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .8em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -121,7 +122,7 @@
   .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
   .res{margin-top:18px;display:grid;gap:10px}
   .rank{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-  .rank .pos{width:40px;height:40px;border-radius:10px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .rank .pos{width:40px;height:40px;border-radius:10px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;display:flex;align-items:center;justify-content:center}
   .rank h4{margin:0 0 .2em;font-family:Sora;font-size:1rem}
   .rank p{margin:0;color:var(--mut);font-size:.92rem}
   .calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -139,7 +140,7 @@
   .nota{font-size:.85rem;color:var(--mut);margin-top:12px}
   .check{display:grid;gap:8px}
   .check label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
-  .check input{width:20px;height:20px;margin-top:2px;accent-color:#FACC15}
+  .check input{width:20px;height:20px;margin-top:2px;accent-color:#6C67BD}
   .check b{font-family:Sora;font-size:.95rem;display:block}
   .check span{font-size:.88rem;color:var(--mut)}
   .veredito{margin-top:14px;border-radius:12px;padding:14px 16px;border:1px solid var(--line);background:var(--bg2)}
@@ -150,7 +151,7 @@
   .trilha a.card{display:block;text-decoration:none!important;color:var(--txt)!important}
   .trilha a.card:hover{border-color:var(--amb)}
   .trilha .tg{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amb);font-family:Sora;font-weight:600}
-  body.light .trilha .tg{color:#854d0e}
+  body.light .trilha .tg{color:#6C67BD}
   .dado{font-family:Sora;font-weight:800;font-size:2rem;color:var(--amb)}
   body.light .dado{color:var(--txt)}
   .fonte{font-size:.8rem;color:var(--mut);display:block;margin-top:.4em}
@@ -160,7 +161,7 @@
   .tb th{font-family:Sora;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);background:var(--bg2)}
   .tb tr:last-child td{border-bottom:none}
   .tb td.g{font-family:Sora;font-weight:800;color:var(--amb)}
-  body.light .tb td.g{color:#854d0e}
+  body.light .tb td.g{color:#6C67BD}
   .tb tr.top td{background:color-mix(in srgb,var(--amb) 8%,transparent)}
   nav .links a.sec{white-space:nowrap}
 </style>
@@ -182,7 +183,7 @@
     <a class="sec" href="#consultor">Consulting</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/empresa-de-ia" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-empresa-de-ia" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -195,10 +196,10 @@
       <p class="lead">Find out which process to hand to an agent first, what it costs in real money and whether it is safe to switch on.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the X-ray</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/empresa-de-ia" target="_blank" rel="noopener">See it on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-empresa-de-ia" target="_blank" rel="noopener">See it on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Your AI company banner: produce AI, don't just consume it"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Your AI company banner: produce AI, don't just consume it"></figure>
   </div>
 </header>
 
@@ -211,7 +212,7 @@
   <span class="chip">What it is</span>
   <h2>The five-layer cake, sized for your business</h2>
   <p class="sub">In Berlin, in October 2026, Jensen Huang (Nvidia) said every company will become an artificial intelligence company and that the way forward is to produce AI, not just consume it. He explained it with a five-layer cake. Here is the same idea translated for the owner of a small business.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="The six pieces of the Your AI company kit" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="The six pieces of the Your AI company kit" loading="lazy" style="width:100%;display:block"></figure>
   <div class="bolo">
     <div class="camada head"><div>Jensen's layer</div><div>In your business</div><div>Kit piece</div></div>
     <div class="camada"><div class="n">5 · Applications</div><div class="p">Your business processes: customer service, scheduling, billing, sales</div><div class="t">Process X-ray</div></div>
@@ -382,7 +383,7 @@
   <p class="nota">Round 1: made-up cases (no real data), temperature zero (the model always answers the same way), one attempt per case, models already installed on the machine. This is not a definitive ranking: it is a starting point for you to repeat the test with your own tasks. The cases, the script and the results are in <a href="https://github.com/linnoff88-dev/arckhe-empresa-de-ia/tree/main/bench" target="_blank" rel="noopener"><code>bench/</code></a> and in <a href="https://github.com/linnoff88-dev/arckhe-empresa-de-ia/blob/main/kit/benchmark-pt.csv" target="_blank" rel="noopener"><code>kit/benchmark-pt.csv</code></a>.</p>
   <p class="nota">To repeat this, install three free programs: <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> (it runs the models on your computer; keep it open), <a href="https://git-scm.com" target="_blank" rel="noopener">git</a> and <a href="https://www.python.org" target="_blank" rel="noopener">Python</a>. Then open the terminal (on Windows, PowerShell; there, use <code>python</code> instead of <code>python3</code> and run the <code>cd</code> on a separate line). On an ordinary computer, use llama3.2 (2 GB); qwen3.6 takes up 23 GB and needs at least 32 GB of memory. The result is saved in <code>bench/minha-rodada/benchmark.csv</code> (opens in Excel), separate from the published run. To test a task of your own, see “Testing your task” in the README.</p>
   <pre><span class="c"># repeat the test on your machine (requires Ollama installed)</span>
-<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/empresa-de-ia</span> &amp;&amp; <span class="k">cd</span> empresa-de-ia
+<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-empresa-de-ia</span> &amp;&amp; <span class="k">cd</span> empresa-de-ia
 <span class="c"># on an ordinary computer, start with the small model:</span>
 <span class="k">ollama pull</span> llama3.2
 <span class="k">python3</span> bench/roda.py rodar --modelos llama3.2:latest --saida bench/minha-rodada
@@ -419,10 +420,10 @@
 
   <div class="grid g3" style="margin-top:22px">
     <a class="card" href="https://github.com/linnoff88-dev/arckhe-empresa-de-ia/blob/main/kit/modelo-consultor.en.md" target="_blank" rel="noopener"><span class="tg">Consultant kit</span><h3>modelo-consultor.en.md</h3><p>Script of 12 questions, a one-page proposal, and a before-and-after report. The pilot spreadsheet is in kit/piloto-semanal.en.csv.</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Course</span><h3>Profissional 2030 · Consultor de IA (in Portuguese)</h3><p>Diagnosis, pilot and value measurement, in 8 lessons.</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Program</span><h3>Consultor de IA · Do rótulo ao resultado (in Portuguese)</h3><p>Find the real constraint and prescribe the simplest solution that works.</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Sales</span><h3>Playbook de consultoria (in Portuguese)</h3><p>How to sell and deliver AI consulting.</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Diagnosis</span><h3>DICA 1 · Mapa do Cliente (in Portuguese)</h3><p>Map a company's processes before automating.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Course</span><h3>Profissional 2030 · Consultor de IA (in Portuguese)</h3><p>Diagnosis, pilot and value measurement, in 8 lessons.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Program</span><h3>Consultor de IA · Do rótulo ao resultado (in Portuguese)</h3><p>Find the real constraint and prescribe the simplest solution that works.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Sales</span><h3>Playbook de consultoria (in Portuguese)</h3><p>How to sell and deliver AI consulting.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Diagnosis</span><h3>DICA 1 · Mapa do Cliente (in Portuguese)</h3><p>Map a company's processes before automating.</p></a>
     <a class="card" href="https://eventos.ARCKHÉ.pro/consultoria-ia/" target="_blank" rel="noopener"><span class="tg">Area</span><h3>AI Consulting</h3><p>All of ARCKHÉ's consulting courses and kits in one place.</p></a>
   </div>
 </div></section>
@@ -432,18 +433,18 @@
   <h2>Where to learn how to build each agent</h2>
   <p class="sub">All open and free. The X-ray already points to one of these for each task in your queue.</p>
   <div class="grid g3">
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Customer service</span><h3>criaagentes</h3><p>A WhatsApp assistant that never makes up an answer (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Service by industry</span><h3>Atende kits</h3><p>Clinic, gym, physiotherapy and nutrition, ready to adapt (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Scheduling and bookings</span><h3>Booking kits</h3><p>Restaurant and hotel, with bookings handled by the agent (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Diagnosis</span><h3>DICA 1 · Customer Map</h3><p>How to map a company's processes before automating (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Implementation</span><h3>Professional 2027</h3><p>AI implementer for SMEs: processes, ROI and delivery (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">People and processes</span><h3>Companies of 2027</h3><p>How people, processes and agents reorganize (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Safety</span><h3>Agent Under Control</h3><p>Use AI agents without getting burned (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Business context</span><h3>camada-contexto</h3><p>What the agent needs to know about your business, in one place (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Tools</span><h3>ARCKHÉ Agent Runtime</h3><p>Get AI to use the tools you already have, with rules (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">Management</span><h3>AI Management · Processes</h3><p>How to manage processes with agents day to day (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">AI factory</span><h3>Local AI Masterclass</h3><p>AI on your own machine: privacy and 24-hour agents (in Portuguese).</p></a>
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><span class="tg">First steps</span><h3>From chat to agent</h3><p>From ChatGPT to your first agent, in four steps (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Customer service</span><h3>criaagentes</h3><p>A WhatsApp assistant that never makes up an answer (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Service by industry</span><h3>Atende kits</h3><p>Clinic, gym, physiotherapy and nutrition, ready to adapt (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Scheduling and bookings</span><h3>Booking kits</h3><p>Restaurant and hotel, with bookings handled by the agent (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Diagnosis</span><h3>DICA 1 · Customer Map</h3><p>How to map a company's processes before automating (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Implementation</span><h3>Professional 2027</h3><p>AI implementer for SMEs: processes, ROI and delivery (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">People and processes</span><h3>Companies of 2027</h3><p>How people, processes and agents reorganize (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Safety</span><h3>Agent Under Control</h3><p>Use AI agents without getting burned (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Business context</span><h3>camada-contexto</h3><p>What the agent needs to know about your business, in one place (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Tools</span><h3>ARCKHÉ Agent Runtime</h3><p>Get AI to use the tools you already have, with rules (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">Management</span><h3>AI Management · Processes</h3><p>How to manage processes with agents day to day (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">AI factory</span><h3>Local AI Masterclass</h3><p>AI on your own machine: privacy and 24-hour agents (in Portuguese).</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-empresa-de-ia/ target="_blank" rel="noopener"><span class="tg">First steps</span><h3>From chat to agent</h3><p>From ChatGPT to your first agent, in four steps (in Portuguese).</p></a>
   </div>
 </div></section>
 
@@ -463,7 +464,7 @@
   <div class="wrap">
     <div class="pill">HTML + JS in the browser</div><div class="pill">No sign-up</div><div class="pill">CSV kit</div><div class="pill">Local test with Ollama</div>
     <p style="margin-top:18px">Your AI company · based on Jensen Huang's keynote at GTC Berlin (10/21/2026) and on research by Cetic.br, Serasa Experian, Gartner and OWASP ·
-      <a href="https://github.com/linnoff88-dev/empresa-de-ia">linnoff88-dev/empresa-de-ia</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-empresa-de-ia">linnoff88-dev/empresa-de-ia</a> ·
       <a href="https://www.youtube.com/watch?v=t-mBC3kuhLM" target="_blank" rel="noopener">video</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
@@ -491,11 +492,11 @@ var T={
     ['Reply to a patient complaint','atend',4,20,0,1,2]
   ],
   kits:{
-    atend:['criaagentes, WhatsApp (in Portuguese)','https://linnoff88-dev.github.io/
-    agenda:['atende kits (clinic, gym) or booking kits (in Portuguese)','https://linnoff88-dev.github.io/
-    doc:['ARCKHÉ Agent Runtime (in Portuguese)','https://linnoff88-dev.github.io/
-    venda:['From chat to agent, step 4 (social media) (in Portuguese)','https://linnoff88-dev.github.io/
-    interno:['AI Management · Processes (in Portuguese)','https://linnoff88-dev.github.io/
+    atend:['criaagentes, WhatsApp (in Portuguese)','https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+    agenda:['atende kits (clinic, gym) or booking kits (in Portuguese)','https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+    doc:['ARCKHÉ Agent Runtime (in Portuguese)','https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+    venda:['From chat to agent, step 4 (social media) (in Portuguese)','https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+    interno:['AI Management · Processes (in Portuguese)','https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
   },
   checklist:[
     ["The agent's task is written down",'It knows what it does, what it does not do and when to hand over to a person.'],
@@ -664,7 +665,7 @@ var TF={
     '',
     'Out of scope: the other processes in the queue and integrations not listed above.',
     '',
-    'Made with the Your AI company kit (ARCKHÉ AI): https://linnoff88-dev.github.io/
+    'Made with the Your AI company kit (ARCKHÉ AI): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
   ],
   por:'Prepared by {cons} · ', valor:'- Fee: {v}', filaItem:'{i}. {t} ({h} h per month)',
   aviso:{"horas":"The calculator has different numbers from the 1st in the X-ray queue ({h1} h per month). Click “Use the 1st in the queue in the calculator” so the calculation applies to that process.","chk": "The checklist is not yet at pilot level: check the items that are already guaranteed before sending.", "neg": "With these numbers the agent costs more than it does today. Review the math before proposing.", "cam": "The chosen path is not the cheapest in the comparator ({best})."},

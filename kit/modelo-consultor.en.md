@@ -1,6 +1,6 @@
 # Consultant's model: applying the "Your AI company" kit to a client
 
-For people who do AI consulting for small and medium-sized businesses. There are 6 steps, from the first coffee to the 30-day pilot report, using the tools in the guide (https://linnoff88-dev.github.io/
+For people who do AI consulting for small and medium-sized businesses. There are 6 steps, from the first coffee to the 30-day pilot report, using the tools in the guide (https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 The underlying rule: **one process at a time, measured before and after**. You don't sell "AI"; you sell a task that starts costing less and a number that proves it.
 
 ## The 6 steps
@@ -105,8 +105,8 @@ The guide has the **Build the summary** button, which fills in this text with th
 
 ## Go deeper (open ARCKHÉ courses and kits)
 
-- Professional 2030 · AI Consultant (diagnosis, pilot and value measurement) (in Portuguese): https://linnoff88-dev.github.io/
-- AI Consultant · From label to result (in Portuguese): https://linnoff88-dev.github.io/
-- Sales with AI · Consulting playbook (in Portuguese): https://linnoff88-dev.github.io/
-- DICA 1 · Client Map (diagnosis) (in Portuguese): https://linnoff88-dev.github.io/
+- Professional 2030 · AI Consultant (diagnosis, pilot and value measurement) (in Portuguese): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+- AI Consultant · From label to result (in Portuguese): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+- Sales with AI · Consulting playbook (in Portuguese): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+- DICA 1 · Client Map (diagnosis) (in Portuguese): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 - AI Consulting area (courses and kits): https://eventos.ARCKHÉ.pro/consultoria-ia/en/

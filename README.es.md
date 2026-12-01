@@ -1,6 +1,6 @@
 # Tu empresa de IA
 
-[![Tu empresa de IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Tu empresa de IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Este es un kit gratuito para que el dueño de una pequeña o mediana empresa dej
 
 ## 📖 Guía de uso
 
-Guía completa con las herramientas interactivas: **https://linnoff88-dev.github.io/
+Guía completa con las herramientas interactivas: **https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 
 ## De dónde viene
 

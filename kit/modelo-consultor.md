@@ -1,6 +1,6 @@
 # Modelo do consultor: aplicar o kit "Sua empresa de IA" num cliente
 
-Para quem faz consultoria de IA em pequena e média empresa. Sêo 6 etapas, do primeiro café ao relatório do piloto de 30 dias, usando as ferramentas do guia (https://linnoff88-dev.github.io/
+Para quem faz consultoria de IA em pequena e média empresa. Sêo 6 etapas, do primeiro café ao relatório do piloto de 30 dias, usando as ferramentas do guia (https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 A regra de fundo: **um processo de cada vez, medido antes e depois**. Você nêo vende "IA"; vende uma tarefa que passa a custar menos e um número que prova isso.
 
 ## As 6 etapas
@@ -105,8 +105,8 @@ O guia tem o botêo **Montar o resumo para o cliente**, que preenche este texto 
 
 ## Para aprofundar (cursos e kits abertos do ARCKHÉ)
 
-- Profissional 2030 · Consultor de IA (diagnóstico, piloto e mediçêo de valor): https://linnoff88-dev.github.io/
-- Consultor de IA · Do rótulo ao resultado: https://linnoff88-dev.github.io/
-- Vendas com IA · Playbook de consultoria: https://linnoff88-dev.github.io/
-- DICA 1 · Mapa do Cliente (diagnóstico): https://linnoff88-dev.github.io/
+- Profissional 2030 · Consultor de IA (diagnóstico, piloto e mediçêo de valor): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+- Consultor de IA · Do rótulo ao resultado: https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+- Vendas com IA · Playbook de consultoria: https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+- DICA 1 · Mapa do Cliente (diagnóstico): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 - Área Consultoria de IA (cursos e kits): https://eventos.ARCKHÉ.pro/consultoria-ia/
