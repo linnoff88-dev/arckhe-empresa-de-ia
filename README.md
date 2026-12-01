@@ -1,6 +1,6 @@
 # Sua empresa de IA
 
-[![Sua empresa de IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-empresa-de-ia/guia/)
+[![Sua empresa de IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-empresa-de-ia/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -76,4 +76,4 @@ Tudo isso roda no navegador (⚙️ JavaScript da página); não há servidor ne
 - Keynote de Jensen Huang, GTC Berlim 2026.
 
 ---
-Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-empresa-de-ia) — conteúdo aberto e gratuito.
+Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-empresa-de-ia/guia/index.html) — conteúdo aberto e gratuito.
