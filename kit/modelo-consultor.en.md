@@ -109,4 +109,4 @@ The guide has the **Build the summary** button, which fills in this text with th
 - AI Consultant · From label to result (in Portuguese): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 - Sales with AI · Consulting playbook (in Portuguese): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 - DICA 1 · Client Map (diagnosis) (in Portuguese): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
-- AI Consulting area (courses and kits): https://eventos.ARCKHÉ.pro/consultoria-ia/en/
+- AI Consulting area (courses and kits): https://eventos.ARCKHÉ AI/consultoria-ia/en/

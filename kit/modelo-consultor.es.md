@@ -109,4 +109,4 @@ La guía tiene el botón **Armar el resumen**, que completa este texto con los n
 - Consultor de IA · Del rótulo al resultado (en portugués): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 - Ventas con IA · Playbook de consultoría (en portugués): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 - DICA 1 · Mapa del Cliente (diagnóstico) (en portugués): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
-- Área Consultoría de IA (cursos y kits): https://eventos.ARCKHÉ.pro/consultoria-ia/es/
+- Área Consultoría de IA (cursos y kits): https://eventos.ARCKHÉ AI/consultoria-ia/es/

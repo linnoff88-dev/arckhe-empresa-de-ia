@@ -109,4 +109,4 @@ O guia tem o botêo **Montar o resumo para o cliente**, que preenche este texto 
 - Consultor de IA · Do rótulo ao resultado: https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 - Vendas com IA · Playbook de consultoria: https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 - DICA 1 · Mapa do Cliente (diagnóstico): https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
-- Área Consultoria de IA (cursos e kits): https://eventos.ARCKHÉ.pro/consultoria-ia/
+- Área Consultoria de IA (cursos e kits): https://eventos.ARCKHÉ AI/consultoria-ia/
