@@ -76,4 +76,4 @@ All of this runs in the browser (⚙️ the page's JavaScript); there is no serv
 - Jensen Huang keynote, GTC Berlin 2026.
 
 ---
-Part of [ARCKHÉ AI](https://ARCKHÉ AI) — open and free content.
+Part of [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) — open and free content.
