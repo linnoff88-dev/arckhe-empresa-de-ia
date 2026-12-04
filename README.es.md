@@ -1,6 +1,6 @@
 # Tu empresa de IA
 
-[![Tu empresa de IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
+[![Tu empresa de IA](https://linnoff88-dev.github.io/arckhe-empresa-de-ia/guia/)](https://linnoff88-dev.github.io/arckhe-empresa-de-ia/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
